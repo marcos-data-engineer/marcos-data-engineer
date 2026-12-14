@@ -8,7 +8,7 @@
 ### 💡 About Me
 
 - 🔭 **Focus:** B2B technical consulting in Data Architecture, self-hosted workflow automation, and on-premise Private AI ecosystems (`llama.cpp`, FastAPI gateways, RAG) built for predictable costs and strict LGPD/GDPR compliance.
-- ⚡ **Experience:** 30+ years of hands-on experience in mission-critical Linux infrastructure, N2/N3 operations, server hardening, and Oracle SQL performance tuning.
+- ⚡ **Experience:** Proven hands-on track record in mission-critical Linux infrastructure, L2/L3 operations, server hardening, automated backup/continuity, and Oracle SQL performance tuning.
 - 🎓 **Education:** Post-Graduate Degree in Data Engineering & AI Architecture (**XP Educação**) and Associate Degree (Tecnólogo) in Internet Systems Technology (**Instituto Federal de Brasília - IFB**).
 
 ---
