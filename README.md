@@ -1,57 +1,59 @@
 # Marcos Vasconcellos de Andrade
 
-**Consultor de TI & Especialista em Soluções Autônomas**  
-*Infraestrutura Linux | Engenharia de Dados | Automação (n8n/Python) & IA Privada (Ollama)*
+**Data Engineer & Applied AI Architect**  
+*Private LLMs (`llama.cpp`) | B2B Automation (`n8n`, Python, Docker) | Oracle SQL & Enterprise Linux Infrastructure*
 
 ---
 
-### 💡 Sobre Mim
+### 💡 About Me
 
-- 🔭 **Atuação:** Consultoria técnica B2B em infraestrutura Linux, automação de fluxos operacionais e implantação de ecossistemas de IA Privada (On-Premise) em conformidade com a LGPD/GDPR.
-- ⚡ **Experiência:** +10 anos em ambientes críticos do setor público e privado, gestão de suporte N2/N3, hardening de servidores e otimização de bancos de dados Oracle SQL.
-- 🎓 **Formação:** Pós-Graduado em Engenharia e Arquitetura de Dados com IA (XP Educação) e Graduado em Sistemas para Internet (IFB).
+- 🔭 **Focus:** B2B technical consulting in Data Architecture, self-hosted workflow automation, and on-premise Private AI ecosystems (`llama.cpp`, FastAPI gateways, RAG) built for predictable costs and strict LGPD/GDPR compliance.
+- ⚡ **Experience:** 30+ years of hands-on experience in mission-critical Linux infrastructure, N2/N3 operations, server hardening, and Oracle SQL performance tuning.
+- 🎓 **Education:** Post-Graduate Degree in Data Engineering & AI Architecture (**XP Educação**) and Associate Degree (Tecnólogo) in Internet Systems Technology (**Instituto Federal de Brasília - IFB**).
 
 ---
 
-### 🛠️ Matriz de Competências Técnicas
+### 🛠️ Technical Stack
 
-| Categoria | Tecnologias & Ferramentas |
+| Category | Technologies & Tools |
 | :--- | :--- |
-| **Infraestrutura & Linux** | Debian, Ubuntu, CentOS, Fedora, Hardening, Systemd, Firewalls, Redes Corporativas, Suporte N2/N3 |
-| **Automação & IA Privada** | n8n (Self-Hosted), Docker, Python, Shell/Bash Scripting, Ollama, Open WebUI, Agentes de IA |
-| **Dados & Analítica** | Oracle SQL Avançado (Performance Tuning), Pentaho ETL, Power BI, Modelagem Relacional |
-| **Governança & Práticas** | ITIL (Gestão de Incidentes), SLAs, Capacity Planning, IT Asset Management, Conformidade LGPD/GDPR |
+| **Private AI & Local LLMs** | `llama.cpp`, FastAPI Gateways, RAG Pipelines, Hybrid Routing, AI Agents |
+| **B2B Automation** | `n8n` (Self-Hosted in Docker), Python RPA, REST APIs, Webhooks, Bash Scripting |
+| **Data & Analytics** | Oracle SQL & PL/SQL (Performance Tuning), PostgreSQL, Apache Airflow, PySpark, Pentaho ETL, Power BI |
+| **Enterprise Linux** | Fedora, Debian, Ubuntu, Hardening, `systemd`, Firewalls, Corporate Networking, N2/N3 Support |
+| **Governance & Compliance** | ITIL Incident Management, SLAs, Capacity Planning, LGPD/GDPR Data Privacy |
 
 ---
 
-### 🚀 Projetos em Destaque
+### 🚀 Featured Projects
 
-| Projeto | Descrição | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| 🖥️ **[homelab-ai-cluster](https://github.com/marcos-data-engineer/homelab-ai-cluster)** | Arquitetura distribuída de Homelab com IA Privada On-Premise (Ollama multi-nó), KVM Wayland e áudio PipeWire. | `Fedora` `Ollama` `Deskflow` `PipeWire` `Snapcast` `systemd` |
-| 📊 **[airflow-XPe](https://github.com/marcos-data-engineer/airflow-XPe)** | Pipeline analítico com Apache Airflow, PySpark e arquitetura Medalhão (Bronze/Silver/Gold). | `Apache Airflow` `PySpark` `Python` `Docker` |
-| ⚡ **[n8n-workflows](https://github.com/marcos-data-engineer/n8n-workflows)** | Pipelines autônomos de automação, orquestração de APIs e agentes de IA locais (LGPD). | `n8n` `Docker` `Ollama` `Python` |
-| 🔄 **[gdrive-sync](https://github.com/marcos-data-engineer/gdrive-sync)** | Sincronização bidirecional e backup resiliente em Linux com automação por daemon e CLI. | `Bash` `systemd` `rclone` `inotify` |
-| 🗄️ **[advanced-sql-oracle-lab](https://github.com/marcos-data-engineer/advanced-sql-oracle-lab)** | Padrões avançados de Oracle SQL/PL-SQL corporativo, queries hierárquicas, tuning e LGPD. | `Oracle` `PL/SQL` `PostgreSQL` `Performance Tuning` |
-| 🐳 **[pentaho-server-docker](https://github.com/marcos-data-engineer/pentaho-server-docker)** | Implantação conteinerizada de Pentaho Server 9.0 CE com OpenJDK 8 e drivers corporativos. | `Docker` `Pentaho` `Java` `ETL` `BI` |
-| 🌱 **[CO2-Calculator](https://github.com/marcos-data-engineer/CO2-Calculator)** | Aplicação web reativa para cálculo e análise ambiental de pegada de carbono. | `Vue.js 3` `Vite` `REST APIs` |
-| 📝 **[Arquitetura de Dados & IA (Blog)](https://marcos-data-engineer.github.io/blog/)** | Hub de artigos técnicos e documentação sobre Linux, Engenharia de Dados e IA Privada. | `Jekyll` `GitHub Pages` `Markdown` |
+| 🖥️ **[homelab-ai-cluster](https://github.com/marcos-data-engineer/homelab-ai-cluster)** | Distributed Homelab architecture with on-premise Private AI (`llama.cpp` multi-node), Wayland KVM (`Deskflow`), and PipeWire audio clustering. | `Fedora` `llama.cpp` `Deskflow` `PipeWire` `Snapcast` `systemd` |
+| ⚡ **[n8n-workflows](https://github.com/marcos-data-engineer/n8n-workflows)** | Production B2B automation workflows for self-hosted `n8n` integrated with local Private AI (`llama.cpp`) and LGPD compliance. | `n8n` `Docker` `llama.cpp` `Python` |
+| 🤖 **[rpa-n8n-python](https://github.com/marcos-data-engineer/rpa-n8n-python)** | Daily FX quote RPA pipeline: `n8n` orchestrates schedules and alerts, Python (`FastAPI`) executes extraction and processing. | `n8n` `Python` `FastAPI` `Docker` |
+| 📊 **[airflow-XPe](https://github.com/marcos-data-engineer/airflow-XPe)** | End-to-end Data Engineering pipeline with Apache Airflow, PySpark, and Medallion architecture (Bronze/Silver/Gold). | `Apache Airflow` `PySpark` `Python` `Docker` |
+| 🔄 **[gdrive-sync](https://github.com/marcos-data-engineer/gdrive-sync)** | Interactive bidirectional Linux sync manager for Google Drive using `rclone`, `systemd`, and `inotify`. | `Bash` `systemd` `rclone` `inotify` |
+| 🗄️ **[advanced-sql-oracle-lab](https://github.com/marcos-data-engineer/advanced-sql-oracle-lab)** | Enterprise Oracle SQL & PL/SQL patterns (`Bulk Collect`/`FORALL`), hierarchical queries, performance tuning, and LGPD data masking. | `Oracle` `PL/SQL` `PostgreSQL` `Performance Tuning` |
+| 🐳 **[pentaho-server-docker](https://github.com/marcos-data-engineer/pentaho-server-docker)** | Containerized Pentaho Server 9.0 CE setup with OpenJDK 8, Oracle/PostgreSQL JDBC drivers, and persistent volumes. | `Docker` `Pentaho` `Java` `ETL` `BI` |
+| 🌱 **[CO2-Calculator](https://github.com/marcos-data-engineer/CO2-Calculator)** | Reactive web application for CO2 emissions calculation and ESG environmental impact analysis. | `Vue.js 3` `Vite` `REST APIs` |
+| 📝 **[Data Architecture & AI Insights (Blog)](https://marcos-data-engineer.github.io/blog/)** | Technical blog covering Data Engineering, Private AI (`llama.cpp`), B2B automation, and Enterprise Linux. | `Jekyll` `GitHub Pages` `Markdown` |
 
 ---
 
-### 🎓 Formação & Certificações
+### 🎓 Education & Credentials
 
-- **Pós-Graduação em Engenharia e Arquitetura de Dados com IA** — XP Educação (2024)
-- **Graduação em Tecnologia em Sistemas para Internet** — Instituto Federal de Brasília (2020)
+- **Post-Graduate Degree in Data Engineering & AI Architecture** — XP Educação (2024)
+- **Associate Degree (Tecnólogo) in Internet Systems Technology** — Instituto Federal de Brasília - IFB (2020)
 - **AI Data Engineer Expert** — XP Educação (2025)
 - **AWS Generative AI Bootcamp** — AWS (2024)
-- **Formação Oracle SQL & PL/SQL Developer** — Oracle (2018)
+- **Oracle SQL & PL/SQL Developer** — Oracle (2018)
 
 ---
 
-### 📫 Conecte-se Comigo
+### 📫 Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0B132B?style=for-the-badge&logo=githubpages&logoColor=white)](https://marcos-data-engineer.github.io/dataengineer.github.io/)
+[![Technical Blog](https://img.shields.io/badge/Technical_Blog-121011?style=for-the-badge&logo=jekyll&logoColor=white)](https://marcos-data-engineer.github.io/blog/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcos-data-engineer)
-[![Blog](https://img.shields.io/badge/Blog_Técnico-121011?style=for-the-badge&logo=github&logoColor=white)](https://marcos-data-engineer.github.io/blog/)
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.marcos.dataengineer@gmail.com)
-
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact.marcos.dataengineer@gmail.com)
